@@ -24,9 +24,9 @@ Abra `index.html` em um navegador. É necessária conexão com a internet para c
 
 `node --check script.js` passou. A revisão manual no Chrome foi feita em desktop e em largura estreita: as imagens carregaram, as setas avançaram o carrossel, a rolagem horizontal atualizou o indicador de 03 para 04, e o menu móvel abriu e navegou até a seção de sabores. A hierarquia e os cartões de unidades também foram conferidos. O console do navegador não foi inspecionado nesta etapa.
 
-## Preparação para GitHub Pages
+## Publicação no GitHub Pages
 
-O projeto é estático: `index.html` está na raiz, CSS e JavaScript usam caminhos relativos, e não há etapa de build ou dependências de servidor. Para a publicação futura no repositório independente `padaria-do-joao-demo`, use **Settings → Pages → Deploy from a branch**, escolha a branch principal (por exemplo, `main`) e a pasta `/(root)`. Não é necessário workflow nem domínio personalizado.
+Repositório público independente: [padaria-do-joao-demo](https://github.com/lborges-tech/padaria-do-joao-demo). O site está configurado com **Deploy from a branch**, branch `main` e pasta `/(root)`: https://lborges-tech.github.io/padaria-do-joao-demo/ . O projeto é estático, com `index.html` na raiz e caminhos relativos para CSS e JavaScript; não requer build, workflow personalizado ou domínio próprio.
 
 ## Conferência local — 15/12/2026
 
