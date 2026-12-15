@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#211b17" />
+    <meta
+      name="description"
+      content="Padaria do João — o lugar onde você começa seu dia. Panificação, confeitaria e cafeteria."
+    />
+    <title>Padaria do João — Lugar onde você começa seu dia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" id="topo">
+      <a class="wordmark" href="#topo" aria-label="Padaria do João, início">
+        <span class="wordmark__small">padaria do</span>
+        <span class="wordmark__name">João<span class="wordmark__period">.</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+        aria-label="Abrir menu"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-navigation" aria-label="Navegação principal">
+        <a href="#sabores">Nossos sabores</a>
+        <a href="#unidades">Unidades</a>
+        <a class="nav-cta" href="#sabores">Conheça o cardápio <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="demo-disclosure demo-disclosure--hero" role="note">
+          Este é um projeto demonstrativo independente, desenvolvido para fins de apresentação conceitual. Não representa o site oficial da Padaria do João e não possui vínculo ou aprovação comercial da empresa.
+        </p>
+        <img
+          class="hero__image"
+          src="https://images.unsplash.com/photo-1633969075781-6e2c751ba75b?auto=format&fit=crop&w=2200&q=82"
+          srcset="
+            https://images.unsplash.com/photo-1633969075781-6e2c751ba75b?auto=format&fit=crop&w=900&q=78 900w,
+            https://images.unsplash.com/photo-1633969075781-6e2c751ba75b?auto=format&fit=crop&w=1500&q=80 1500w,
+            https://images.unsplash.com/photo-1633969075781-6e2c751ba75b?auto=format&fit=crop&w=2200&q=82 2200w
+          "
+          sizes="100vw"
+          alt="Xícara de café ao lado de um pedaço de pão, em fotografia ilustrativa."
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="hero__grain" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow"><span></span> Panificação · Confeitaria · Cafeteria</p>
+          <h1 id="hero-title">Padaria<br /><em>do João</em></h1>
+          <p class="hero__slogan">O lugar onde você começa seu dia.</p>
+          <p class="hero__description">Um começo gostoso. Uma pausa com carinho. O sabor de estar por perto.</p>
+          <div class="hero__actions">
+            <a class="button button--gold" href="#sabores">Conheça nossos sabores <span aria-hidden="true">↗</span></a>
+            <a class="button button--outline" href="#unidades">Encontre sua unidade <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero__footnote">
+          <span>Feito para começar bem</span>
+          <span class="hero__line" aria-hidden="true"></span>
+          <span>Desde cedo, com você</span>
+        </div>
+        <div class="hero__scroll" aria-hidden="true"><span>Role para descobrir</span><b>↓</b></div>
+      </section>
+
+      <section class="flavor-section section-pad" id="sabores" aria-labelledby="flavor-title">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <p class="eyebrow eyebrow--dark"><span></span> 01 / Feito para o seu dia</p>
+            <h2 id="flavor-title">Sabores que fazem<br />parte do <em>seu dia.</em></h2>
+          </div>
+          <div class="section-heading__aside">
+            <p>Da primeira fornada à pausa para o café, descubra os sabores que fazem parte da Padaria do João.</p>
+            <span class="section-heading__note">Fotografias de banco · não representam o cardápio da padaria</span>
+          </div>
+        </div>
+
+        <div class="carousel-shell" aria-roledescription="carrossel" aria-label="Categorias da padaria">
+          <div class="carousel-track" id="flavor-track" tabindex="0" aria-label="Categorias. Use as setas para navegar.">
+            <article class="flavor-card flavor-card--bread">
+              <img
+                src="https://images.pexels.com/photos/36930940/pexels-photo-36930940/free-photo-of-artisanal-sourdough-bread-held-by-baker.png?auto=compress&cs=tinysrgb&w=1100"
+                srcset="https://images.pexels.com/photos/36930940/pexels-photo-36930940/free-photo-of-artisanal-sourdough-bread-held-by-baker.png?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/36930940/pexels-photo-36930940/free-photo-of-artisanal-sourdough-bread-held-by-baker.png?auto=compress&cs=tinysrgb&w=1100 1100w"
+                sizes="(max-width: 700px) 82vw, (max-width: 1100px) 48vw, 32vw"
+                alt="Pão sourdough nas mãos de uma pessoa, em fotografia de banco ilustrativa."
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="flavor-card__veil"></div>
+              <span class="flavor-card__index">01</span>
+              <span class="photo-label">Imagem ilustrativa</span>
+              <div class="flavor-card__caption"><span>O começo de tudo</span><h3>Panificação</h3></div>
+            </article>
+
+            <article class="flavor-card flavor-card--coffee">
+              <img
+                src="https://images.pexels.com/photos/35135152/pexels-photo-35135152/free-photo-of-cozy-breakfast-with-fresh-croissant-and-coffee.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                srcset="https://images.pexels.com/photos/35135152/pexels-photo-35135152/free-photo-of-cozy-breakfast-with-fresh-croissant-and-coffee.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/35135152/pexels-photo-35135152/free-photo-of-cozy-breakfast-with-fresh-croissant-and-coffee.jpeg?auto=compress&cs=tinysrgb&w=1100 1100w"
+                sizes="(max-width: 700px) 82vw, (max-width: 1100px) 48vw, 32vw"
+                alt="Croissant e café sobre uma mesa de madeira, em fotografia de banco ilustrativa."
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="flavor-card__veil"></div>
+              <span class="flavor-card__index">02</span>
+              <span class="photo-label">Imagem ilustrativa</span>
+              <div class="flavor-card__caption"><span>Um tempo só seu</span><h3>Cafeteria</h3></div>
+            </article>
+
+            <article class="flavor-card flavor-card--snack">
+              <img
+                src="https://images.unsplash.com/photo-1641848421554-f692b9dc9d8e?auto=format&fit=crop&w=1000&q=78"
+                srcset="https://images.unsplash.com/photo-1641848421554-f692b9dc9d8e?auto=format&fit=crop&w=700&q=74 700w, https://images.unsplash.com/photo-1641848421554-f692b9dc9d8e?auto=format&fit=crop&w=1100&q=78 1100w"
+                sizes="(max-width: 700px) 82vw, (max-width: 1100px) 48vw, 32vw"
+                alt="Coxinha ilustrativa, salgado tradicional fotografado sobre uma tábua."
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="flavor-card__veil"></div>
+              <span class="flavor-card__index">03</span>
+              <span class="photo-label">Imagem ilustrativa</span>
+              <div class="flavor-card__caption"><span>Para qualquer hora</span><h3>Salgados</h3></div>
+            </article>
+
+            <article class="flavor-card flavor-card--cake">
+              <img
+                src="https://images.pexels.com/photos/19499006/pexels-photo-19499006/free-photo-of-close-up-of-cakes-on-display.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                srcset="https://images.pexels.com/photos/19499006/pexels-photo-19499006/free-photo-of-cakes-on-display.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/19499006/pexels-photo-19499006/free-photo-of-cakes-on-display.jpeg?auto=compress&cs=tinysrgb&w=1100 1100w"
+                sizes="(max-width: 700px) 82vw, (max-width: 1100px) 48vw, 32vw"
+                alt="Bolos decorados em uma vitrine, em fotografia de banco ilustrativa."
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="flavor-card__veil"></div>
+              <span class="flavor-card__index">04</span>
+              <span class="photo-label">Imagem ilustrativa</span>
+              <div class="flavor-card__caption"><span>Um motivo para celebrar</span><h3>Bolos e doces</h3></div>
+            </article>
+
+            <article class="flavor-card flavor-card--confectionery">
+              <img
+                src="https://images.pexels.com/photos/30512697/pexels-photo-30512697/free-photo-of-assorted-cookies-and-pastries-in-a-bakery-display.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                srcset="https://images.pexels.com/photos/30512697/pexels-photo-30512697/free-photo-of-assorted-cookies-and-pastries-in-a-bakery-display.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/30512697/pexels-photo-30512697/free-photo-of-assorted-cookies-and-pastries-in-a-bakery-display.jpeg?auto=compress&cs=tinysrgb&w=1100 1100w"
+                sizes="(max-width: 700px) 82vw, (max-width: 1100px) 48vw, 32vw"
+                alt="Seleção de biscoitos e doces em vitrine, em fotografia de banco ilustrativa."
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="flavor-card__veil"></div>
+              <span class="flavor-card__index">05</span>
+              <span class="photo-label">Imagem ilustrativa</span>
+              <div class="flavor-card__caption"><span>Uma pausa com sabor</span><h3>Confeitaria</h3></div>
+            </article>
+          </div>
+
+          <div class="carousel-footer">
+            <div class="carousel-progress" aria-hidden="true"><span id="carousel-progress"></span></div>
+            <span class="carousel-count" id="carousel-count" aria-live="polite">01 <i>/ 05</i></span>
+            <div class="carousel-controls">
+              <button class="carousel-button" id="carousel-prev" type="button" aria-label="Mostrar categorias anteriores" disabled>←</button>
+              <button class="carousel-button" id="carousel-next" type="button" aria-label="Mostrar próximas categorias">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="locations-section section-pad" id="unidades" aria-labelledby="locations-title">
+        <div class="locations-intro">
+          <div>
+            <p class="eyebrow"><span></span> 02 / Perto de você</p>
+            <h2 id="locations-title">Estamos<br />esperando por <em>você.</em></h2>
+          </div>
+          <div class="locations-intro__aside">
+            <p>Três unidades, um mesmo carinho. Encontre a unidade que combina com o seu caminho.</p>
+            <span class="pending-note"><span aria-hidden="true">✳</span> Endereços e horários em confirmação</span>
+          </div>
+        </div>
+
+        <div class="location-grid">
+          <article class="location-card">
+            <div class="location-card__visual location-card__visual--imb">
+              <span class="location-card__visual-index" aria-hidden="true">01</span>
+              <p class="location-card__photo-copy"><span>Fotografia da unidade</span><strong>Aguardando envio</strong></p>
+            </div>
+            <div class="location-card__body">
+              <p class="eyebrow eyebrow--dark">Município a confirmar</p>
+              <h3>Imbariê</h3>
+              <div class="location-detail"><span>Endereço</span><strong>A confirmar</strong></div>
+              <div class="location-detail"><span>Funcionamento</span><strong>A confirmar</strong></div>
+              <span class="location-link location-link--pending">Localização a confirmar</span>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-card__visual location-card__visual--campinas">
+              <span class="location-card__visual-index" aria-hidden="true">02</span>
+              <p class="location-card__photo-copy"><span>Fotografia da unidade</span><strong>Aguardando envio</strong></p>
+            </div>
+            <div class="location-card__body">
+              <p class="eyebrow eyebrow--dark">Município a confirmar</p>
+              <h3>Nova Campinas</h3>
+              <div class="location-detail"><span>Endereço</span><strong>A confirmar</strong></div>
+              <div class="location-detail"><span>Funcionamento</span><strong>A confirmar</strong></div>
+              <span class="location-link location-link--pending">Localização a confirmar</span>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-card__visual location-card__visual--fragoso">
+              <span class="location-card__visual-index" aria-hidden="true">03</span>
+              <p class="location-card__photo-copy"><span>Fotografia da unidade</span><strong>Aguardando envio</strong></p>
+            </div>
+            <div class="location-card__body">
+              <p class="eyebrow eyebrow--dark">Município a confirmar</p>
+              <h3>Fragoso</h3>
+              <div class="location-detail"><span>Endereço</span><strong>A confirmar</strong></div>
+              <div class="location-detail"><span>Funcionamento</span><strong>A confirmar</strong></div>
+              <span class="location-link location-link--pending">Localização a confirmar</span>
+            </div>
+          </article>
+        </div>
+        <p class="locations-disclaimer">Municípios, endereços, horários e fotos de cada unidade aguardam confirmação da Padaria do João.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark--footer" href="#topo" aria-label="Voltar ao início">
+        <span class="wordmark__small">padaria do</span>
+        <span class="wordmark__name">João<span class="wordmark__period">.</span></span>
+      </a>
+      <p>O lugar onde você começa seu dia.</p>
+      <a href="#topo" class="back-top">Voltar ao topo ↑</a>
+    </footer>
+    <p class="demo-disclosure">Demonstração conceitual · Fotografias ilustrativas, sem vínculo com as unidades.</p>
+  </body>
+</html>
